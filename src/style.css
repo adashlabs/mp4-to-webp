@@ -607,6 +607,12 @@ footer .license-note {
   text-align: right;
 }
 
+footer .repo-link {
+  color: var(--ink);
+  text-align: right;
+  text-decoration: none;
+}
+
 footer .footer-brand {
   color: var(--ink);
   font-weight: 700;

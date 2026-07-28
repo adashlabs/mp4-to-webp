@@ -426,7 +426,7 @@ onBeforeUnmount(() => {
     <footer>
       <a class="footer-brand" href="https://adash.me" target="_blank" rel="noopener noreferrer">adash labs</a>
       <p>MP4 to WebP Converter · Videoların cihazında kalır.</p>
-      <a href="https://github.com" target="_blank" rel="noreferrer">GitHub ↗</a>
+      <a class="repo-link" href="https://github.com/adashlabs/mp4-to-webp" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
     </footer>
   </main>
 </template>
