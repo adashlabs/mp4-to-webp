@@ -154,7 +154,11 @@ async function convert() {
         time,
       })
       progress.value = Math.round(((index + 1) / count) * 100)
-      if (index % 5 === 0) await new Promise(requestAnimationFrame)
+      if (index % 5 === 0) {
+        await new Promise((resolve) =>
+          document.hidden ? setTimeout(resolve, 10) : requestAnimationFrame(resolve)
+        )
+      }
     }
     message.value = `${count} WebP karesi hazır.`
   } catch (error) {

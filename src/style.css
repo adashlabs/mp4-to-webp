@@ -420,30 +420,46 @@ select {
   border: 0;
   cursor: pointer;
   font-weight: 700;
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease, opacity 0.2s ease, background 0.2s ease;
 }
 
 .primary-button {
   min-height: 55px;
   margin-top: 28px;
   padding: 0 18px;
-  border-radius: 10px;
+  border-radius: 12px;
   background: var(--accent);
   color: #070807;
-  font-size: 12px;
+  font-size: 13px;
+  box-shadow: 0 4px 14px rgba(223, 255, 86, 0.15);
 }
 
 .primary-button:hover:not(:disabled) {
-  background: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(223, 255, 86, 0.3);
+  background: #e6ff70;
+}
+
+.primary-button:active:not(:disabled) {
+  transform: translateY(0);
 }
 
 .primary-button:disabled {
   cursor: not-allowed;
   opacity: 0.35;
+  box-shadow: none;
 }
 
 .primary-button.stop {
   justify-content: center;
-  background: #9d321e;
+  background: #a93222;
+  color: #f4f4ef;
+  box-shadow: 0 4px 14px rgba(169, 50, 34, 0.15);
+}
+
+.primary-button.stop:hover:not(:disabled) {
+  background: #c33b28;
+  box-shadow: 0 6px 20px rgba(169, 50, 34, 0.3);
 }
 
 .progress-area {
@@ -500,24 +516,39 @@ select {
 }
 
 .download-button {
-  max-width: 220px;
-  min-height: 52px;
-  padding: 0 16px;
-  border-radius: 10px;
+  max-width: 240px;
+  min-height: 54px;
+  padding: 0 20px;
+  border-radius: 12px;
   background: var(--lime);
-  font-size: 12px;
+  color: #070807;
+  font-size: 14px;
+  box-shadow: 0 6px 16px rgba(223, 255, 86, 0.15);
+}
+
+.download-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(223, 255, 86, 0.3);
+  background: #e6ff70;
+}
+
+.download-button:active:not(:disabled) {
+  transform: translateY(0);
 }
 
 .download-button:disabled {
   opacity: 0.45;
+  box-shadow: none;
+  transform: none;
 }
 
 .zip-badge {
-  padding: 4px 5px;
-  border: 1px solid rgba(7, 8, 7, 0.45);
-  border-radius: 4px;
+  padding: 5px 7px;
+  border: 1px solid rgba(7, 8, 7, 0.2);
+  border-radius: 6px;
   font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-  font-size: 9px;
+  font-size: 10px;
+  background: rgba(7, 8, 7, 0.05);
 }
 
 .frame-grid {
